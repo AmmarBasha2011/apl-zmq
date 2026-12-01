@@ -1,0 +1,20 @@
+{
+  "name": "zmq",
+  "package": "pyzmq",
+  "version": "1.0.0",
+  "title": "مكتبة zmq — رسائل ZeroMQ للغة APL",
+  "description": "رسائل ZeroMQ. كلمات عربية للغة APL تلف حزمة zmq.",
+  "entry": "zmq_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyzmq"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zmq"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zmq"
+}
